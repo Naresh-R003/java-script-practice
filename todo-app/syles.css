@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background: #decece;
+    padding: 20px;
+}
+.todo{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 20px;
+    margin: 50px auto 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    padding:20px 16px 20px 16px;
+}
+.heading{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    
+}
+.input-container{
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #f0f0f0;
+border-radius: 10px;
+/* overflow: hidden; */
+}
+input{
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px 0px 0px 10px;
+    background: transparent;
+    font-size: 16px;
+    -webkit-border-radius: 10px 0px 0px 10px;
+    -moz-border-radius: 10px 0px 0px 10px;
+    -ms-border-radius: 10px 0px 0px 10px;
+    -o-border-radius: 10px 0px 0px 10px;
+}
+button{
+    width: 20%;
+    padding: 10px;
+    border: none;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+ul{
+    list-style: none;
+    margin-top: 20px;
+}
+ul li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    cursor:pointer;
+    margin-bottom: 10px;
+}
+ul li.checked{
+    text-decoration: line-through;
+}
+ul li span:hover{
+    color:red;
+    width: 16px;
+    height: 16px;
+    text-align: center;
+    background-color: #007bff;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
